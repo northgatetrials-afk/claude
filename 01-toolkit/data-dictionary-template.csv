@@ -1,0 +1,1 @@
+variable_name,label,question_text_or_source,type(numeric/categorical/date/text),unit,allowed_values_or_codes,missing_code,derived(Y/N),derivation_rule,objective_number,notes
