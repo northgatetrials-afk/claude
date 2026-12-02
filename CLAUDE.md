@@ -64,7 +64,20 @@ creating accounts. A general "you have permission" does not replace this per-act
   without approval).
 - **daily-brief**: what the scheduled morning task does (inbox + deadlines).
 
-## 6. Keeping state
+## 6. Connected tools and when to use them
+
+| Tool | Use for |
+|---|---|
+| PubMed | Health/biomedical literature search, verifying citations, finding DOIs/PMIDs. Not for social science, education or economics (use web search / Google Scholar via web) |
+| DHS Program | Kenya (country code KE) and other countries' DHS indicators for background, problem statements and data stories. Always discover indicator IDs first; never guess them |
+| Parallel Search / web search | Grey literature, policy documents, KNBS, MoH, funder calls, current facts |
+| Gmail | Read inbox, create drafts. Sending needs approval (except the daily brief to Dr. Mutabari's own two addresses) |
+| Google Calendar | Deadlines and meetings; invites to others need approval |
+| Google Drive | Client documents and shared files |
+| Canva | Marketing graphics, brochures, infographics. No Northgate brand kit yet; use colours #1F4E79 (navy), #2E8B57 (green), #C9772B (amber) |
+| GitHub (this repo) | Templates, client STATUS, code, briefs, decisions |
+
+## 7. Keeping state
 
 - After any client work, update that client's `STATUS.md` (last action, next action, due date).
 - Log decisions that matter in `07-knowledge/decision-log.md`.
